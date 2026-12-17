@@ -2,7 +2,7 @@
   "source": "https://fcainfoweb.nic.in/Reports/DB/DBprices_W.aspx",
   "report_type": "Daily Average Wholesale Prices Of Essential Commodities",
   "report_date": "16/12/2026",
-  "scraped_at": "2026-12-16T14:46:29+00:00",
+  "scraped_at": "2026-12-17T10:24:23+00:00",
   "currency": "INR",
   "price_unit_note": "Wholesale prices are generally shown per quintal; use each row's displayed unit.",
   "record_count": 26,
